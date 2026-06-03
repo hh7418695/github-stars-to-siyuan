@@ -1,0 +1,4 @@
+requests>=2.31.0
+python-dotenv>=1.0.0
+# LLM 评价（可选，不装也能用，只跳过评价）
+# openai>=1.0.0

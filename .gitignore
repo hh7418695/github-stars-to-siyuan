@@ -1,0 +1,28 @@
+# 敏感配置
+.env
+
+# 运行时数据
+synced_repos.json
+evaluations.json
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# macOS
+.DS_Store
+
+# CSV 导出
+github_stars.csv
+
+# agent 相关
+.reasonix/
